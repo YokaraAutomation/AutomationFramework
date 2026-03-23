@@ -1,0 +1,1 @@
+{"uuid":"b7ee4244-79e6-46d6-abda-dcd08be81356","name":"Android.Demo.setUp","children":["f5b8d409-d447-46bc-8b6f-fd99579b13c0"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1773644608857,"stop":1773644608889}],"afters":[],"start":1773644608857,"stop":1773644608889}

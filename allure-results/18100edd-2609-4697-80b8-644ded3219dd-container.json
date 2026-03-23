@@ -1,0 +1,1 @@
+{"uuid":"18100edd-2609-4697-80b8-644ded3219dd","name":"Utils.BaseClass.closeApp","children":["49861722-b9f1-45e4-ade8-7f71682ac707"],"description":"","befores":[],"afters":[{"name":"closeApp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1773376066335,"stop":1773376066732}],"start":1773376066335,"stop":1773376066732}

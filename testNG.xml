@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+
+<suite name="AndroidTest" verbose="1">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+        <listener class-name="Utils.AllureFailureListener"/>
+    </listeners>
+    <test name="YokaraAutomation">
+        <classes>
+            <class name="Android.Demo" />
+            <class name="Android.TestCase2" />
+        </classes>
+    </test>
+</suite>

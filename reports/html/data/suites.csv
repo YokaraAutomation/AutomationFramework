@@ -1,0 +1,4 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"broken","Thu Mar 12 16:43:40 ICT 2026","Thu Mar 12 16:43:55 ICT 2026","15347","AndroidTest","YokaraAutomation","Android.Demo","Android.Demo","sendGiftInLiveRoom","sendGiftInLiveRoom",""
+"passed","Thu Mar 12 16:42:16 ICT 2026","Thu Mar 12 16:43:08 ICT 2026","51327","AndroidTest","YokaraAutomation","Android.Demo","Android.Demo","commentInLiveRoom","commentInLiveRoom",""
+"passed","Thu Mar 12 16:43:15 ICT 2026","Thu Mar 12 16:43:32 ICT 2026","17017","AndroidTest","YokaraAutomation","Android.Demo","Android.Demo","joinPrivateRoom","joinPrivateRoom",""
