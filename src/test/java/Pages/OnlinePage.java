@@ -45,6 +45,8 @@ public class OnlinePage extends Master {
         });
     }
 
+    //Check push git - xóa dòng này đi
+
     public void joinRoom () {
         Allure.step("Join liveroom", () -> {
             clickElement(liveRoomOnSuggestScreen);
